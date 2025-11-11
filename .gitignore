@@ -1,0 +1,77 @@
+# ============================================================
+# e² studio Git Ignore Template
+# Keep auto-generated FSP / Smart Configurator files
+# Ignore build outputs and workspace-specific junk
+# ============================================================
+
+# --- Build output directories ---
+/Debug/
+/Release/
+/Build/
+/build/
+/Output/
+/out/
+
+# --- Object / binary files ---
+*.o
+*.obj
+*.d
+*.map
+*.elf
+*.bin
+*.mot
+*.hex
+*.out
+*.pbd
+*.abs
+*.coe
+*.dep
+*.lib
+*.lst
+*.srec
+*.dump
+*.log
+
+# --- IDE / workspace metadata ---
+/.metadata/
+/.remote/
+/.settings/
+/.externalToolBuilders/
+*.launch
+*.pydevproject
+*.prefs
+*.db
+*.db-shm
+*.db-wal
+
+# --- Eclipse CDT and temporary files ---
+.cproject
+.project
+.loadpath
+.rexcfg/
+*.autosave
+*.swp
+*.swo
+*.user
+*.workspace
+*.makefile
+*.mk
+*.trace
+
+# --- Compiler-specific build intermediates ---
+/.GCCBuild/
+/.CCRXBuild/
+/.ICCRXBuild/
+/.IRACBuild/
+/.ICCRHBuild/
+/.IPRLBuild/
+
+# --- Backup & system files ---
+*~
+*.bak
+*.orig
+*.old
+*.rej
+*.sav
+*.DS_Store
+Thumbs.db
